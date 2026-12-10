@@ -3,7 +3,7 @@
  "package": "cloudinary",
  "version": "1.0.0",
  "title": "مكتبة cloudinary للغة APL",
- "description": "مكتبة cloudinary للغة APL. كلمات عربية للغة APL تلف حزمة cloudinary.",
+ "description": "رفع الصور والفيديو وتحويلها وإدارتها عبر Cloudinary بأسماء عربية: الإعدادات وتحديثها.",
  "entry": "cloudinary_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
